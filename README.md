@@ -4,7 +4,7 @@ A regularly updated archive of newly published papers in top management, entrepr
 
 - **Maintainer**: Zhengchu Zhang
 - **First release**: 2026 March 15
-- **Update date**: 2026 November 30
+- **Update date**: 2026 December 1
 - **Format**: every digest is provided as a PDF (`.pdf`). Each English issue also has a Chinese–English bilingual companion in [bilingual_summary/](bilingual_summary/).
 
 ---
@@ -57,7 +57,7 @@ Updated around **end of month**.
 **Finance digest** ([Finance/](Finance/))
 
 - The Journal of Finance (JF)
-- Journal of Financial Economics (JFE) (Separate files)
+- Journal of Financial Economics (JFE) (separate file for the January–September 2026 issues; included in the monthly digest from 2026-10)
 - Review of Financial Studies (RFS)
 - Journal of Financial and Quantitative Analysis (JFQA)
 - Review of Finance (RF)
@@ -82,7 +82,7 @@ Periodic update.
 | `MGMT_LITERATURE/weekly_digest_YYYY-MM-DD_en.pdf`     | `bilingual_summary/weekly_digest_YYYY-MM-DD_bilingual.pdf`         |
 | `RP_JBV/monthly_digest_YYYY-MM-DD_jbv_rp_en.pdf`      | `bilingual_summary/monthly_digest_YYYY-MM-DD_jbv_rp_bilingual.pdf` |
 | `Management_Science/ms_monthly_digest_YYYY-MM_en.pdf` | `bilingual_summary/ms_monthly_digest_YYYY-MM_bilingual.pdf`        |
-| `Finance/finance_digest_YYYY-MM-DD_en.pdf`            | `bilingual_summary/finance_digest_YYYY-MM_(MM)_main_bilingual.pdf` |
+| `Finance/finance_digest_YYYY-MM-DD_en.pdf`            | `bilingual_summary/finance_digest_YYYY-MM_(MM)_bilingual.pdf` (`_main_bilingual.pdf` through 2026-09) |
 
 ---
 
